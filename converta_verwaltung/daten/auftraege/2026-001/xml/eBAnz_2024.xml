@@ -1,0 +1,378 @@
+<?xml  version="1.0" encoding="UTF-8"?>
+<UnternehmensregisterPublikation xmlns="http://www.unternehmensregister.de/publikation/layout" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.unternehmensregister.de/publikation/layout unternehmensregisterpublikation.xsd" Bereich="Unternehmensregister" Version="1">
+    <Bekanntmachungskopf>
+        <Firmenname>SET SCHULZ ELEKTRO TECHNIK LIMITED<nZ/>Registered Number: 5366723</Firmenname>
+        <Firmensitz>Wertheim</Firmensitz>
+        <Titel>MICRO-ENTITY ACCOUNTS FOR THE YEAR ENDED 31/12/2024</Titel>
+    </Bekanntmachungskopf>
+    <BerichtsteilUeberschrift>MICRO-ENTITY BALANCE SHEET<nZ/>As at 31/12/2024</BerichtsteilUeberschrift>
+    <A><nZ/></A>
+    <TABLE>
+        <COL width="56%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="4%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="10%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="10%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="10%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="10%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>    
+        <THEAD xmlns="http://www.unternehmensregister.de/publikation/layout">
+            <TR Hervorhebung="Z-Kopf">
+                <TD align="left"><nZ/></TD>
+                <TD align="center"><nZ/></TD>
+                <TD colspan="2" align="center">As at<nZ/>31/12/2024</TD>
+                <TD colspan="2" align="center">As at</TD>
+            </TR>
+            <TR Hervorhebung="Z-Kopf">
+                <TD align="left"><nZ/></TD>
+                <TD align="center">Note</TD>
+                <TD align="center">Euro</TD>
+                <TD align="center">Euro</TD>
+                <TD align="center">Euro</TD>
+                <TD align="center">Euro</TD>
+            </TR>
+        </THEAD>   
+        <TBODY xmlns="http://www.unternehmensregister.de/publikation/layout">
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Called up share capital not paid</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right">0,00</TD>
+                <TD align="right">0,00</TD>
+                <TD align="right">0,00</TD>
+            </TR>
+            <TR>
+                <TD align="left">Intangible Assets</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Tangible fixed Assets</TD>
+                <TD align="center">2</TD>
+                <TD align="right">2.476,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">1.175,00</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Investments</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Fixed Assets</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">2.4776,00</TD>
+                <TD align="right">2.4776,00</TD>
+                <TD align="right">1.175,00</TD>
+                <TD align="right">1.175,00</TD>
+            </TR>
+            <TR>
+                <TD align="left">Stocks</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">2.170,57</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">2.223,77</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Debtors &amp; other items of property:<nZ/>amount falling due within one year</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">14.711,17</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">10.737,55</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Investments</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Cash at bank and in hand</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">12.566,76</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">517,47</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Current Assets</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">29.448,50</TD>
+                <TD align="right">29.448,50</TD>
+                <TD align="right">13.478,79</TD>
+                <TD align="right">13.478,79</TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Payments and accrued income</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Creditors: amounts falling due within one year</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">(6.167,62)</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">(2.594,84)</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR Hervorhebung="Gruppe">
+                <TD align="left">Net Current Assets (liabilities)</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">23.280,88</TD>
+                <TD align="right">23.280,88</TD>
+                <TD align="right">10.883,95</TD>
+                <TD align="right">10.883,95</TD>
+            </TR>
+             <TR Hervorhebung="Hauptgruppe">
+                <TD align="left">Total Assets Less Current Liabilities</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><b>25.756,88</b></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">12.058,95</TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Debtors &amp; other items of property:<nZ/>amounts falling due after more than one year</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Creditors: amounts failing due after more than one year</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">(15.705,17)</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">(10.035,26)</TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Provisions for liabilities and charges</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">(1.519,85)</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">(1.500)</TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Accruals and deferred income</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Untaxed reserves</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+            </TR>
+            <TR Hervorhebung="Hauptgruppe">
+                <TD align="left"><nZ/></TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><b>8.531,86</b></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">523,69</TD>
+            </TR>
+            <TR>
+                <TD align="left"><nZ/></TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR Hervorhebung="Z-Kopf">
+                <TD align="left">Financed by:</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR Hervorhebung="Untergruppe">
+                <TD align="left">Capital and Reserves (Government Funds)</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Called up share capital</TD>
+                <TD align="center">3</TD>
+                <TD align="right">144,99</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">144,99</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Share premium account</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Other reserves</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">0,00</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Retained earnings / Accumulated losses brought forward</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">378,70</TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">6.648,19</TD>
+                <TD align="right"><nZ/></TD>
+            </TR>
+            <TR>
+                <TD align="left">Profit and loss account</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right">8.008,17</TD>
+                <TD align="right">8.531,86</TD>
+                <TD align="right">(6.269,49)</TD>
+                <TD align="right">523,69</TD>
+            </TR>
+            <TR Hervorhebung="Hauptgruppe">
+                <TD align="left">Shareholder's Fund</TD>
+                <TD align="center"><nZ/></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right"><b>8.531,86</b></TD>
+                <TD align="right"><nZ/></TD>
+                <TD align="right">523,69</TD>
+            </TR>
+        </TBODY>
+    </TABLE>
+    <A><nZ/></A>  
+    <A>The director consider that the company is entitled to exemption from the requirement to have an audit under the provisions of section 477(2) of the Companies Act 2006 and members have not required the company to obtain an audit of its accounts for the year in question in accordance with sections 476 of the Act. The directors acknowledge their responsibilities for ensuring that the company keeps accounting records which comply with section 386 of the Companies Act 2006, and for preparing financial statements which give a true and fair view of the state of affairs of the company as at 31/12/2024 and of its profit for the year ended in accordance with the requirements of section 393, and which otherwise comply with the requirements of the Act relating to the financial statements so far as applicable to the company.</A>
+    <A>These accounts have been prepared in accordance with the micro-entity provisions and have been delivered in accordance with the provisions applicable to companies subject to the small companies regime. The accounts wer approved by the board on 11/09/2025 and signed on its behalf.</A>
+    <Signatur>
+        <OrtDatum><nZ/></OrtDatum>
+        <Firmenname><nZ/></Firmenname>
+        <Unterzeichner>Timmi Schulz</Unterzeichner>
+    </Signatur>   
+    <A><nZ/></A>
+    <A>The notes on page 4 to 5 form part of these financial statements.</A>    
+    <Zwischentitel>NOTES TO THE MICRO-ENTITY ACCOUNTS<nZ/>For the year ended 31/12/2024</Zwischentitel>
+    <A><b>1. ACCOUNTING POLICIES</b></A>
+    <A><b>1.1. Basis of preparation of financial statements</b></A>
+    <A>The full financial statements, from which these accounts have been extracted, have been prepared under the historical cost convention and in accordance with the German tax law.</A>
+    <A><b>1.2 Cash flow</b></A>
+    <A>The financial statements do not include a cash flow statement because the company, as a small reporting entity, is exempt from the requirement to prepare such a statement under the Financial Reporting Standard for Smaller Entities (effective April 2008).</A>
+    <A><b>1.3 Turnover</b></A>
+    <A>Turnover comprises the invoiced value of gods and services supplied by the company, exclusive of Value Added Tax.</A>
+    <A><b>1.4 Foreign Currencies</b></A>
+    <A>All figures are reported in Euros.</A>
+    <A><b>1.5 Tangible fixed assets and depreciation</b></A>
+    <A>Tangible fixed assets are stated at cost less depreciation. Depreciation is provided at rates calculated to write off the cost of fixed assets, less their estimated residual value, over their expected useful lives in the following bases:</A>
+    <A><b>Plant and machinery: 99,84 percent</b></A>
+    <A><b>Motor vehicles: 0,16 percent</b></A>
+    <A><b>Furniture, fittings and equipment: 0,00 percent</b></A>
+    <A><nZ/></A>
+    <A><b>2. TANGIBLE FIXED ASSETS</b></A>
+     <TABLE>
+        <COL width="70%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="30%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <THEAD xmlns="http://www.unternehmensregister.de/publikation/layout">
+            <TR Hervorhebung="Z-Kopf">
+                <TD align="left"><nZ/></TD>
+                <TD align="right">Euro</TD>
+            </TR>
+        </THEAD>   
+        <TBODY xmlns="http://www.unternehmensregister.de/publikation/layout">
+            <TR>
+                <TD align="left"><b>Cost or Revaluation</b></TD>
+                <TD align="right"><nZ/></TD>            
+            </TR>
+            <TR>
+                <TD align="left"><nZ/></TD>
+                <TD align="right">1.175,00</TD>            
+            </TR>
+            <TR>
+                <TD align="left">Additions</TD>
+                <TD align="right">1.860,00</TD>            
+            </TR>
+            <TR>
+                <TD align="left">Disposals</TD>
+                <TD align="right"><nZ/></TD>            
+            </TR>
+            <TR>
+                <TD align="left"><b>As at 31/12/2024</b></TD>
+                <TD align="right"><b>3.035,00</b></TD>            
+            </TR>
+            
+            <TR>
+                <TD align="left"><b>Depreciation</b></TD>
+                <TD align="right"><nZ/></TD>            
+            </TR>
+            <TR>
+                <TD align="left">Charge for the year</TD>
+                <TD align="right">559,00</TD>            
+            </TR>
+            <TR>
+                <TD align="left">On disposals</TD>
+                <TD align="right">0,00</TD>            
+            </TR>
+            <TR>
+                <TD align="left"><b>As at 31/12/2024</b></TD>
+                <TD align="right"><b>559,00</b></TD>            
+            </TR>
+             <TR Hervorhebung="Hauptgruppe">
+                <TD align="left"><b>Net book value<nZ/>As at 31/12/2024</b></TD>
+                <TD align="right"><b>2.476,00</b></TD>            
+            </TR>
+        </TBODY>
+    </TABLE>   
+    <A><nZ/></A>
+    <A><b>3. SHARE CAPITAL</b></A>
+     <TABLE>
+        <COL width="70%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <COL width="30%" xmlns="http://www.unternehmensregister.de/publikation/layout"/>
+        <THEAD xmlns="http://www.unternehmensregister.de/publikation/layout">
+            <TR Hervorhebung="Z-Kopf">
+                <TD align="left"><nZ/></TD>
+                <TD align="right">Euro</TD>
+            </TR>
+        </THEAD>   
+        <TBODY xmlns="http://www.unternehmensregister.de/publikation/layout">
+            <TR>
+                <TD align="left"><b>Authorized</b></TD>
+                <TD align="right"><nZ/></TD>            
+            </TR>
+            <TR>
+                <TD align="left">100 Ordinary shares of GBP 1 each</TD>
+                <TD align="right">144,99</TD>            
+            </TR>
+            <TR>
+                <TD align="left"><b>Alloted, called up and fully paid</b></TD>
+                <TD align="right"><nZ/></TD>            
+            </TR>
+            <TR>
+                <TD align="left">100 Ordinary shares of GBP 1 each</TD>
+                <TD align="right">144,99</TD>            
+            </TR>
+        </TBODY>
+    </TABLE>
+</UnternehmensregisterPublikation>

@@ -1,0 +1,1 @@
+"""Service-Schicht für die Converta-Verwaltung."""

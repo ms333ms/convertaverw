@@ -1,0 +1,1 @@
+"""GUI-Paket für die Converta-Verwaltung."""

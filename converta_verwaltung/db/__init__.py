@@ -1,0 +1,1 @@
+"""Datenbank-Paket für die Converta-Verwaltung."""
